@@ -54,5 +54,11 @@
         "auth": "bearer"
       }
     }
-  ]
+  ],
+  "box": {
+    "node": "22",
+    "build": "pnpm install && pnpm run build",
+    "built": ".next",
+    "start": "npx next start"
+  }
 }
